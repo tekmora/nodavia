@@ -6,6 +6,8 @@ Nodavia is a proposed connector that lets a workstation offer spare GPU time to 
 [![Guide](https://img.shields.io/badge/guide-read-155e75?style=for-the-badge)](https://tekmora.github.io/nodavia/)
 [![EUPL 1.2](https://img.shields.io/badge/license-EUPL%201.2-485475?style=for-the-badge)](LICENSE)
 
+![Nodavia](docs/assets/readme.png)
+
 **[Read the design](DESIGN.md)** · [Roadmap](ROADMAP.md) · [Contribute](CONTRIBUTING.md)
 
 ## Start here
@@ -33,3 +35,5 @@ Nodavia (noh-DAH-vee-ah) combines node and via, a route from a workstation to a 
 ## License
 
 [European Union Public Licence 1.2](LICENSE)
+
+Artwork comes from the [Plurano design system](https://github.com/plurano/design-system). Project names and logos are outside the code license.
