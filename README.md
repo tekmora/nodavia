@@ -36,4 +36,4 @@ Nodavia (noh-DAH-vee-ah) combines node and via, a route from a workstation to a 
 
 [European Union Public Licence 1.2](LICENSE)
 
-Artwork comes from the [Plurano design system](https://github.com/plurano/design-system). Project names and logos are outside the code license.
+Artwork comes from [Lineamentum](https://github.com/plurano/lineamentum), the Plurano design system. Project names and logos are outside the code license.
