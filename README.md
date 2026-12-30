@@ -6,7 +6,10 @@ Nodavia is a proposed connector that lets a workstation offer spare GPU time to 
 [![Guide](https://img.shields.io/badge/guide-read-155e75?style=for-the-badge)](https://tekmora.github.io/nodavia/)
 [![EUPL 1.2](https://img.shields.io/badge/license-EUPL%201.2-485475?style=for-the-badge)](LICENSE)
 
-![Nodavia](docs/assets/readme.png)
+<picture>
+  <source media="(max-width: 600px)" srcset="docs/assets/readme-phone.png">
+  <img src="docs/assets/readme.png" width="100%" alt="nodavia — workstation GPU sharing. A violet star chart traces a route from a workstation to a cluster.">
+</picture>
 
 **[Read the design](DESIGN.md)** · [Roadmap](ROADMAP.md) · [Contribute](CONTRIBUTING.md)
 
