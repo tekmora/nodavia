@@ -1,0 +1,18 @@
+version = 1
+
+[[annotations]]
+path = [
+    ".github/**",
+    ".gitignore",
+    "CONTRIBUTING.md",
+    "DESIGN.md",
+    "Makefile",
+    "README.md",
+    "ROADMAP.md",
+    "SECURITY.md",
+    "docs/**",
+    "tests/**",
+]
+precedence = "aggregate"
+SPDX-FileCopyrightText = "2026 lusoris <lusoris@pm.me>"
+SPDX-License-Identifier = "EUPL-1.2"
