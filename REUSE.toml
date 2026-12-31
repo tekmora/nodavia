@@ -11,6 +11,7 @@ path = [
     "ROADMAP.md",
     "SECURITY.md",
     "docs/**",
+    "renovate.json",
     "tests/**",
 ]
 precedence = "aggregate"
