@@ -21,7 +21,7 @@ jobs:
           persist-credentials: false
       - run: make verify-all
   licence:
-    uses: plurano/horistes/.github/workflows/licence.yml@9659b9132ffe228ea93470502a4df9541add9424 # main
+    uses: plurano/horistes/.github/workflows/licence.yml@d11c1658867b113bb0ac0ae1b3d94a864a08a6bc # main
 
   required:
     name: Verify project
